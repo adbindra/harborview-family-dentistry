@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adbindra.github.io/harborview-family-dentistry/sitemap.xml
